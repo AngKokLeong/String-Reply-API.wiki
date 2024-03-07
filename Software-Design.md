@@ -7,9 +7,9 @@ The design of this system is rather simple and it does not have much complexity.
 
 # Design Breakdown
 
-The system will split the data into two components (rules and message).
+The system will split the data into two components (rules and message data).
 
-The rules will consists of only two integers (0-9) and the message is a string data excluding special characters.
+The rules will consists of only two integers (0-9) and the message data is a string data excluding special characters.
 
 Based on the requirements, there are two rules which represents two operations.
 1. Reverse the String data
@@ -56,7 +56,7 @@ The intention initially for this ReplyMessageRuleMapper class was to utilize the
 The purpose here is to show that the rule identifier which could be 1 or 2 is used to identify the method name of the method that contains the implementation of the rule to transform the message data.
 
 
-
+The implementation in ReplyMessageRuleProcessor class is fairly straight forward and it contains the implementation of the rule to transform the message data.
 
 # Development Methods
 
