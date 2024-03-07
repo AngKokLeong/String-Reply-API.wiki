@@ -48,6 +48,14 @@ This diagram shows the process of ReplyMessageDataTransformer class's transformD
 
 
 
+![Drawing2(3)](https://github.com/AngKokLeong/String-Reply-API/assets/53397893/e0ce8db3-b139-4c6c-aa09-6794ae10dedb)
+
+This diagram shows the process of setting up rules and method name in hashmap by static means and process the rules to transform the data.
+The intention initially for this ReplyMessageRuleMapper class was to utilize the information in application.properties however, I wasn't sure about this setup so I went for a simpler method to test and implement which is to initialize the hashmap key value via hard coding.
+
+The purpose here is to show that the rule identifier which could be 1 or 2 is used to identify the method name of the method that contains the implementation of the rule to transform the message data.
+
+
 
 
 # Development Methods
