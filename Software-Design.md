@@ -58,6 +58,13 @@ The purpose here is to show that the rule identifier which could be 1 or 2 is us
 
 The implementation in ReplyMessageRuleProcessor class is fairly straight forward and it contains the implementation of the rule to transform the message data.
 
+# Limitation
+
+There are some cases such as the use of #, % in the Postman test seems to bypass the checks however, the system returns the 400 response code with html code and it did not return the response body it is suppose to do.
+
+I think the manipulation of the filter before passing to the Controller could resolve the issue. Due to time constraint, there are no action taken to resolve this issue.
+
+
 # Development Methods
 
 Each issue in this GitHub repository (String-Reply-API) contains the implementation for one function.
