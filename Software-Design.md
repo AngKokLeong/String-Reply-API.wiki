@@ -32,8 +32,17 @@ There are only 3 major steps for validating and transforming the data.
 ![Drawing2](https://github.com/AngKokLeong/String-Reply-API/assets/53397893/bb9f1b94-940e-4efa-ad8c-f61cf1d7693d)
 
 
-
 This diagram shows the flow of the system starting from the REST Controller which is the ReplyController and its associated steps to transform the data according to the rules specified.
+
+
+
+![Drawing2(1)](https://github.com/AngKokLeong/String-Reply-API/assets/53397893/b99ad1b0-f65b-4d8b-a43f-86bdecbb8f38)
+
+This diagram shows the process of ReplyMessageProcessor class's processMessage().
+
+
+
+![Drawing2(2)](https://github.com/AngKokLeong/String-Reply-API/assets/53397893/5e0791f2-5470-45b5-8e62-98e96f61ec40)
 
 
 
