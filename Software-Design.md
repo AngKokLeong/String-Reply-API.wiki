@@ -25,9 +25,17 @@ There are only 3 major steps for validating and transforming the data.
 
 
 
-# Design Flow
+
+
+# Data Flow
+
+![Drawing2](https://github.com/AngKokLeong/String-Reply-API/assets/53397893/bb9f1b94-940e-4efa-ad8c-f61cf1d7693d)
+
+
 
 This diagram shows the flow of the system starting from the REST Controller which is the ReplyController and its associated steps to transform the data according to the rules specified.
+
+
 
 
 # Development Methods
