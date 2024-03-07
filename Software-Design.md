@@ -1,13 +1,33 @@
-The design of this system is rather simple and it does not have much complexity. There are service classes and exception classes and Response Model classes created to fulfil the requirement and ensure code readability and easy maintenance. Unit Tests are done for each function created and it is done intensively as frequent as I can to ensure I can test all corner test cases in Junit.
+
+# Introduction
+
+The design of this system is rather simple and it does not have much complexity. There are service classes and exception classes and Response Model classes created to fulfil the requirement and ensure code readability and easy maintenance. Unit Tests are done for each function created and it is done intensively as frequent as I can to ensure I can test all corner test cases in JUnit.
+
+
+
+# Design Breakdown
+
+The system will split the data into two components (rules and message).
+
+The rules will consists of only two integers (0-9) and the message is a string data excluding special characters.
+
+Based on the requirements, there are two rules which represents two operations.
+1. Reverse the String data
+2. Encode the string data with MD5 hashing
+
+There are only 3 major steps for validating and transforming the data.
+1. Validate the message data structure
+2. Prepare the required data components into two parts (rule and message data)
+3. Transform the data based on the given rule
 
 
 
 
 
 
-
+# Design Flow
 
 This diagram shows the flow of the system starting from the REST Controller which is the ReplyController and its associated steps to transform the data according to the rules specified.
 
 
-
+# Development Methods
