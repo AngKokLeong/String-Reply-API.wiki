@@ -39,3 +39,8 @@ This diagram shows the flow of the system starting from the REST Controller whic
 
 
 # Development Methods
+
+Each issue in this GitHub repository (String-Reply-API) contains the implementation for one function.
+Each implementation have unit tests written to ensure that the functions are well tested before pushed to master branch.
+A Pull Request is created to prepare for review and merge into master branch.
+A Test evidence is commented in the comments section of the Pull Request as a form of screenshot to prove that the function are tested.
